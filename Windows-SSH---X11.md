@@ -1,5 +1,7 @@
 #PuTTY on MS-Windows
 
+Find this at http://tinyurl.com/h3fsg8c
+
 ## Installing PuTTY 
 
 Go to the PuTTY download page
