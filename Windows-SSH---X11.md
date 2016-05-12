@@ -85,3 +85,9 @@ Again, hold up a <span style="color:red">Red</span> card if you need help!
 8. Click the "Open" button to connect to your running VM.
 9. You should now have a terminal session on your remote computer!
 10. <span style="color:green">Green Card</span>!
+
+## Cyberduck
+
+Install this for Windows or Mac for transferring files. 
+
+https://cyberduck.io/?l=en
