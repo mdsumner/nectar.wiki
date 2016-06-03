@@ -1,6 +1,13 @@
-Raijin has a bunch of CMIP5 data. 
+* Raijin has a bunch of CMIP5 data.
+* CoE maintains a list of all files here: http://climate-cms.unsw.wikispaces.net/page/diff/CMIP5+data/583900095
+ 
+The file list is a bit out of date, we should fix that and put it in a standard location on raijin and elsewhere. 
 
-## get R ready for the file database
+## build a shiny page with the list somewhere
+
+...
+
+## get the file list in R on Raijin
 
 Install packages , 
 ```bash
