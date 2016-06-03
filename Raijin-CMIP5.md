@@ -40,8 +40,7 @@ files <- tbl(cm5, "cmip5")
 select(files, model) %>% collect() %>% distinct()
 ```
 
-Etc. etc. 
-
+```
 Source: local data frame [65 x 1]
 
            model
@@ -58,3 +57,4 @@ Source: local data frame [65 x 1]
 10     FGOALS-g2
 ..           ...
 
+```
