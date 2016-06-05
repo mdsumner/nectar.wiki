@@ -5,7 +5,7 @@ The file list is a bit out of date, we should fix that and put it in a standard 
 
 ## build a shiny page with the list somewhere
 
-...
+https://github.com/mdsumner/CMIP5files
 
 ## get the file list in R on Raijin
 
