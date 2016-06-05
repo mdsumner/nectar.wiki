@@ -1,5 +1,7 @@
 http://pj.freefaculty.org/blog/?p=315
 
+It looks like we can run RStudio even within a batch job: https://rpubs.com/garthtarr/35444
+
 ```bash
 module load gcc/5.2.0 
 
