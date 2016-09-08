@@ -17,9 +17,13 @@ Find the shortcut, or just run the .exe
 
 ## Connect directly from the command line
 
-Use ssh from the command line just like those Linux or Apple folk
+Use ssh from the command line just like those Linux or Apple folk: 
 
-ssh -i mykey.pem username@ip.address.the.cloud
+```bash
+ssh -i <path/to/mykey.pem> <username>@<ip.address.the.cloud>
+```
+
+You will now be logged in to your new server. 
 
 ## Or set up a connection shortcut in MobaXterm
 
@@ -28,3 +32,6 @@ ssh -i mykey.pem username@ip.address.the.cloud
 * check that it's using port 22 
 * configure it to use your keypair.pem file 
 * (configure any other settings relevant to your situation)
+* Double-click your saved shortcut
+
+You will now be logged in to your new server
