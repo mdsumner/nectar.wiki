@@ -1,6 +1,6 @@
 This is *an alternative* to installing "Putty", and we now recommend use of **MobaXTerm**. 
 
-If PuTTY is not installed, follow the installation instructions.
+If MobaXTerm is not installed, follow the installation instructions.
 
 ## Install MobaXTerm
 
