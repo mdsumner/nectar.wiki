@@ -15,6 +15,16 @@ Download either:
 
 Find the shortcut, or just run the .exe
 
-## Use ssh from the command line just like those Linux or Apple folk
+## Connect directly from the command line
+
+Use ssh from the command line just like those Linux or Apple folk
 
 ssh -i mykey.pem username@ip.address.the.cloud
+
+## Or set up a connection shortcut in MobaXterm
+
+* create a new SSH session 
+* input your ip address "Remote Host", and username **ubuntu**
+* check that it's using port 22 
+* configure it to use your keypair.pem file 
+* (configure any other settings relevant to your situation)
