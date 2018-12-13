@@ -21,11 +21,19 @@ module load  gdal/2.2.2            ## rgdal, sf, vapour
 module load  proj/4.9.3            ## proj4, quadmesh
 ```
 
-readr, dplyr, rgeos, RcppEigen - WIP
 
 ```bash
 module load  geos/3.5.0            ## rgeos, angstroms
 ```
+
+- [x] readr
+- [] dplyr
+- [] rgeos
+- [] RcppEigen
+
+
+
+
 
 install.packages:
 ncdf4, devtools,  raster, dplyr, RcppEigen
