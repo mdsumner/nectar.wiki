@@ -7,3 +7,26 @@ https://github.com/r-lib/processx/issues/165
 * R CMD build processx
 * R CMD INSTALL  processx_3.2.1.tar.gz
 
+
+https://github.com/mdsumner/nectar/wiki/Configure-R-on-raijin
+
+
+module load R/3.5.1                ## uhuh
+module load netcdf/4.6.1p          ## ncdf4, RNetCDF, sf, rgdal, vapour, tidync
+module unload intel-cc/12.1.9.293  ## old
+module load intel-cc/17.0.1.132    ## modern
+## forget this for now module load udunits/2.1.24         ## RNetCDF
+module load mesa/8.0.5             ## rgl (quadmesh)
+module load  gdal/2.2.2            ## rgdal, sf, vapour
+module load  proj/4.9.3            ## proj4, quadmesh
+
+install.packages:
+ncdf4, devtools,  raster
+
+remotes::install_github:
+
+mdsumner/geometry, hypertidy/quadmesh, 
+
+
+
+
