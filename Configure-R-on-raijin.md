@@ -1,3 +1,8 @@
+General notes
+
+* can't use Ncpus to install packages
+* RcppEigen fails too ...
+
 ## processx - fix for devtools
 
 https://github.com/r-lib/processx/issues/165
