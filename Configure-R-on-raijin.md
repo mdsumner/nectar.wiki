@@ -1,3 +1,8 @@
+```bash
+ module load R/3.5.1
+mdsumner/geometry, hypertidy/quadmesh, hypertidy/angstroms
+```
+
 General notes
 
 >We do not install R packages centrally. You will need to install what you want locally. Our R web page shows what you need to do:
