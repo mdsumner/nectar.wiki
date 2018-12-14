@@ -1,7 +1,19 @@
 General notes
 
-* can't use Ncpus to install packages
-* RcppEigen fails too ...
+>We do not install R packages centrally. You will need to install what you want locally. Our R web page shows what you need to do:
+
+> https://opus.nci.org.au/display/Help/R
+
+> For v3.5.1 you need to load
+
+> module load intel-fc/2018.3.222
+> module load intel-cc/2018.3.222
+
+> do not load any gcc modules unless you really have to. Especially stay away from gcc later than 4.9.0.
+
+> For some of the packages you need, you may have to load another modules, for example RnetCDF will likely need 
+> netcdf module. Always choose the latest available.
+
 
 ## processx - fix for devtools
 
